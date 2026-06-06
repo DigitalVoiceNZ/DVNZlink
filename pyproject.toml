@@ -1,0 +1,12 @@
+[project]
+name = "dvnzlink"
+version = "0.1.0"
+description = "route PCM output of DVSwitch Analog Bridge to a Discord voice channel"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "discord-py[voice]>=2.7.1",
+    "dotenv>=0.9.9",
+    "pynacl>=1.5.0",
+]
+
